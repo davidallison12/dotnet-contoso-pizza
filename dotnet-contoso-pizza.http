@@ -1,0 +1,44 @@
+@dotnet_contoso_pizza_HostAddress = http://localhost:5214
+# @no-verify
+
+
+GET {{dotnet_contoso_pizza_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{dotnet_contoso_pizza_HostAddress}}/pizza/
+Accept: application/json
+
+###
+
+GET {{dotnet_contoso_pizza_HostAddress}}/pizza/1
+Accept: application/json
+
+###
+GET {{dotnet_contoso_pizza_HostAddress}}/pizza/5
+Accept: application/json
+
+###
+
+POST {{dotnet_contoso_pizza_HostAddress}}/pizza/
+Content-Type: application/json
+
+{
+    "name": "Hawaii",
+    "isGlutenFree": false
+}
+
+###
+
+PUT {{dotnet_contoso_pizza_HostAddress}}/pizza/2
+Content-Type: application/json
+
+{
+    "id": 3,
+    "name": "Hawaiian",
+    "isGlutenFree": false
+}
+
+###
+
